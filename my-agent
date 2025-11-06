@@ -1,0 +1,2 @@
+#!/bin/bash
+echo "Received message: $1"
