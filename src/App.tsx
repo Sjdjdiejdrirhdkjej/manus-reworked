@@ -25,7 +25,7 @@ function App() {
       setMessages((prevMessages) => [...prevMessages, { text: 'typingIndicator', sender: 'ai' }]);
       
       // Get AI response from Mistral
-      getChatResponse(input, mode)
+      getChatResponse(input)
         .then(response => {
           setMessages((prevMessages) => [...prevMessages.slice(0, -1), { text: response, sender: 'ai' }]);
         })
