@@ -31,7 +31,7 @@ function App() {
         })
         .catch(error => {
           const errorResponse: Message = { text: `Error: ${error.message}`, sender: 'ai' };
-          setMessages((prevMessages) => [...prevMessages, errorResponse]);
+          setMessages((prevMessages) => [...prevMessages.slice(0, -1), errorResponse]);
         });
     }
   };
